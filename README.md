@@ -1,4 +1,5 @@
-# ⚔️ Blade Arena — PvP Sword-Fighting Game (HTML5 + Roblox)
+# ⚔️ Blade Arena
+![Blade Arena](Blade%20Arena_Neon%20Combat%20Showcase.png)
 
 A fast-paced sword-fighting arena built in **two ready-to-play versions**:
 1. **Instant Offline HTML5 (`index.html` / `BladeArena.html`)** — Play right in any browser (or live via **GitHub Pages**) with **Sparring Bots**, **1v1 Duel**, and **2-Player Local PvP**.
